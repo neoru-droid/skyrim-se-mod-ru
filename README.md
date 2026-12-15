@@ -10,7 +10,7 @@ I built a standalone, reversible Cheat Engine table and in-game mod menu specifi
 
 - [Game page, live demo clips and SHA-256 checksums](https://neoru-droid.com/en/games/skyrim-se/)
 - [Latest Release on GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru/releases/latest) - free dynamic-AOB Cheat Engine tables (`EN` / `RU`, 15 options + clean reset).
-- [Word Wall Tablet in-game Mod Menu on Boosty](https://boosty.to/cd_tixo) - 14-day flagship early access, opens free here on day 15.
+- [Word Wall Tablet in-game Mod Menu on Boosty](https://boosty.to/cd_tixo) - 30-day flagship early access, opens free here on day 31.
 
 ## What Is Included
 
@@ -53,7 +53,7 @@ I built a standalone, reversible Cheat Engine table and in-game mod menu specifi
 
 - [Страница игры, короткое демо и контрольные суммы SHA-256](https://neoru-droid.com/games/skyrim-se/)
 - [Последний релиз на GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru/releases/latest) - бесплатная таблица Cheat Engine (`RU` и `EN`, 15 опций + чистый сброс).
-- [Мод-меню «Скрижаль Стены Слов» на Boosty](https://boosty.to/cd_tixo) - флагманский ранний доступ 14 дней, с 15-го дня открывается здесь свободно.
+- [Мод-меню «Скрижаль Стены Слов» на Boosty](https://boosty.to/cd_tixo) - флагманский ранний доступ 30 дней, с 31-го дня открывается здесь свободно.
 - [Telegram-канал с обновлениями под патчи](https://t.me/neoru_droid)
 
 ## Что внутри
